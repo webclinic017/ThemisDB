@@ -1,6 +1,6 @@
 # Developer LLM Wiki — Build/Test/CI/Operations
 
-Datum: 2026-11-23
+Datum: 2026-11-30
 Status: Active
 
 ## .github/workflows/benchmark-performance-gate.yml
