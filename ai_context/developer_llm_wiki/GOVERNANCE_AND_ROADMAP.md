@@ -1,6 +1,6 @@
 # Developer LLM Wiki — Governance and Roadmap
 
-Datum: 2026-11-30
+Datum: 2026-12-07
 Status: Active
 
 ## AI_WIKI_INTEGRATION_PLAYBOOK.md
@@ -374,37 +374,37 @@ Status: Active
 
 ## ai_context/developer_llm_wiki/BUILD_TEST_CI_AND_OPERATIONS.md
 - Kategorie: governance_and_docs
-- Hash: `169a6e6ebad0ea6d`
+- Hash: `e8632bf3edff3d99`
 - Titel: Developer LLM Wiki — Build/Test/CI/Operations
 - Auszug:
-  - Datum: 2026-11-30
+  - Datum: 2026-12-07
   - Status: Active
   - - Kategorie: build_test_ci
 
 ## ai_context/developer_llm_wiki/GOVERNANCE_AND_ROADMAP.md
 - Kategorie: governance_and_docs
-- Hash: `af2e20970e94126c`
+- Hash: `2128e3662661aef9`
 - Titel: Developer LLM Wiki — Governance and Roadmap
 - Auszug:
-  - Datum: 2026-11-23
+  - Datum: 2026-11-30
   - Status: Active
   - - Kategorie: governance_and_docs
 
 ## ai_context/developer_llm_wiki/INDEX.md
 - Kategorie: governance_and_docs
-- Hash: `da85b4d587db1b05`
+- Hash: `04d125a7a47ef437`
 - Titel: Developer LLM Wiki — Index
 - Auszug:
-  - Datum: 2026-11-30
+  - Datum: 2026-12-07
   - Status: Active
   - Bezug: CI-verwaltete Entwickler-Wissensbasis fuer Coder-LLMs
 
 ## ai_context/developer_llm_wiki/MODULES_AND_APIS.md
 - Kategorie: governance_and_docs
-- Hash: `1d50d98fe168d38f`
+- Hash: `aafa2b806fbea60f`
 - Titel: Developer LLM Wiki — Modules and APIs
 - Auszug:
-  - Datum: 2026-11-30
+  - Datum: 2026-12-07
   - Status: Active
   - - Kategorie: modules_and_api
 
@@ -473,10 +473,10 @@ Status: Active
 
 ## ai_context/developer_llm_wiki/WIKI_DELTA_REPORT.md
 - Kategorie: governance_and_docs
-- Hash: `b40350718da74d07`
+- Hash: `7c478fd5310b54d0`
 - Titel: Developer LLM Wiki — Delta Report
 - Auszug:
-  - Datum: 2026-11-23
+  - Datum: 2026-11-30
   - Status: Active
   - - Added: 7958
 

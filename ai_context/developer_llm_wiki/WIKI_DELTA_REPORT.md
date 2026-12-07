@@ -1,6 +1,6 @@
 # Developer LLM Wiki — Delta Report
 
-Datum: 2026-11-30
+Datum: 2026-12-07
 Status: Active
 
 ## Summary
