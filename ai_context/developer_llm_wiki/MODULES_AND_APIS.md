@@ -1,6 +1,6 @@
 # Developer LLM Wiki — Modules and APIs
 
-Datum: 2026-12-07
+Datum: 2026-12-14
 Status: Active
 
 ## include/acceleration/ai_hardware_dispatcher.h
