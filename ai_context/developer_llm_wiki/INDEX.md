@@ -1,6 +1,6 @@
 # Developer LLM Wiki — Index
 
-Datum: 2026-12-14
+Datum: 2026-12-21
 Status: Active
 Bezug: CI-verwaltete Entwickler-Wissensbasis fuer Coder-LLMs
 Primary (Quelle der Wahrheit): DOCUMENTATION_GOVERNANCE.md, ROADMAP.md, FUTURE_ENHANCEMENTS.md, ai_context/COPILOT_INSTRUCTIONS.md
@@ -10,7 +10,7 @@ Primary (Quelle der Wahrheit): DOCUMENTATION_GOVERNANCE.md, ROADMAP.md, FUTURE_E
 - Ziel: Onboarding- und Coding-relevantes Wissen fuer Entwickler-LLMs
 - Laufmodus: INCREMENTAL
 - Quellen gesamt: 7958
-- Quellen-Hash: `a542d88f4a3798a7c0e9b279dcb76fbdc4b8ae7004ec0b6000f8e6eb9303ef64`
+- Quellen-Hash: `a4f76342dd23706522dcfc1624bfa3b9816d916f58e1a0c9d74b4eee28f74ee6`
 
 ## Artefakte
 
