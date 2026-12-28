@@ -2,7 +2,7 @@
 
 > **Auto-generated** — do not edit manually.
 > Source: `tools/architecture-generator/generate_architecture.py`
-> Generated: `2026-10-05T02:14:20.786113+00:00`
+> Generated: `2026-12-28T09:26:49.524772+00:00`
 
 ## Statistics
 
@@ -14,10 +14,10 @@
 | Modules with private plugin | 4 |
 | Modules with API contracts | 6 |
 | Documentation sources scanned | 1238 |
-| LLM Wiki source files | 7907 |
+| LLM Wiki source files | 7958 |
 | LLM Wiki module/API entries | 80 |
-| LLM Wiki generated | `2026-09-28T03:05:28+00:00` |
-| ai_working artifacts | 14 |
+| LLM Wiki generated | `2026-12-21T10:20:45+00:00` |
+| ai_working artifacts | 26 |
 
 ## Module Architecture Diagram
 
@@ -355,14 +355,14 @@ Isolated modules (no incoming/outgoing dependency): 30
 ## Knowledge Sources
 
 ### Developer LLM Wiki
-- Generated at: `2026-09-28T03:05:28+00:00`
-- Source hash: `8c50fbc504ad0d61a71d543b4d21af834eb03a6e7f766d6821aad9fa2cd6e2f5`
-- Source file count: 7907
+- Generated at: `2026-12-21T10:20:45+00:00`
+- Source hash: `a4f76342dd23706522dcfc1624bfa3b9816d916f58e1a0c9d74b4eee28f74ee6`
+- Source file count: 7958
 - Module/API entries indexed: 80
 
 ### ai_working Artifacts
-Wave/batch reports: 1
-JSON analysis artifacts: 5
+Wave/batch reports: 3
+JSON analysis artifacts: 9
 
 ### Documentation Sources
 1238 documentation files scanned from `docs/` and repository root governance files.
@@ -371,12 +371,12 @@ JSON analysis artifacts: 5
 
 | Source | SHA-256 prefix |
 |--------|----------------|
-| `ARCHITECTURE.md` | `b93becd20240f892` |
+| `ARCHITECTURE.md` | `ae20eb3d06ad033d` |
 | `FUTURE_ENHANCEMENTS.md` | `de552eeef9d1ac51` |
 | `ROADMAP.md` | `cfe020b4fe206ed5` |
 | `ai_context/ARCHITECTURE_CLASSIFICATION.md` | `57a7f2182a1193c8` |
 | `ai_context/MODULES_AND_NAMESPACES.md` | `bf42dba44a39f8cb` |
 | `ai_context/api_contracts/` | `6384de3aba1abb3b` |
-| `ai_context/developer_llm_wiki/` | `57c73987f7b2b1ac` |
-| `ai_working/` | `c49689581560a06c` |
-| `docs/` | `e4774d948d35d41f` |
+| `ai_context/developer_llm_wiki/` | `162351c5fa0680a8` |
+| `ai_working/` | `7b73a28e80eabcf8` |
+| `docs/` | `3fa720bfc822b13e` |
